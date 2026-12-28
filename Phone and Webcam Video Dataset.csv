@@ -1,0 +1,81 @@
+gender,age,ethnicity,ethnicity_group,capture_device_brand,capture_device_model,capture_device_raw,capture_device_type,file_role,height,set_id,width
+Male,19,European,European,Realme,7 Pro,Realme 7 pro,phone,phone_photo_1,3672,fbda2920637d04bda57d5f3bb695c49f,6528
+Male,19,European,European,Realme,7 Pro,Realme 7 pro,phone,phone_photo_2,3672,fbda2920637d04bda57d5f3bb695c49f,6528
+Male,19,European,European,Realme,7 Pro,Realme 7 pro,phone,phone_video_1,720,fbda2920637d04bda57d5f3bb695c49f,1280
+Male,19,European,European,Realme,7 Pro,Realme 7 pro,phone,phone_video_2,720,fbda2920637d04bda57d5f3bb695c49f,1280
+Male,19,European,European,,,,,webcam_photo_1,2304,fbda2920637d04bda57d5f3bb695c49f,2304
+Male,19,European,European,,,,,webcam_photo_2,2304,fbda2920637d04bda57d5f3bb695c49f,2304
+Male,19,European,European,,,,,webcam_video_1,1088,fbda2920637d04bda57d5f3bb695c49f,1440
+Male,19,European,European,,,,,webcam_video_2,1088,fbda2920637d04bda57d5f3bb695c49f,1440
+Male,25,European,European,Xiaomi,Mi 5,Xiaomi MI 5,phone,phone_photo_1,1512,ec622c39861b07aa041e33374a683c15,2688
+Male,25,European,European,Xiaomi,Mi 5,Xiaomi MI 5,phone,phone_photo_2,1512,ec622c39861b07aa041e33374a683c15,2688
+Male,25,European,European,Xiaomi,Mi 5,Xiaomi MI 5,phone,phone_video_1,1080,ec622c39861b07aa041e33374a683c15,1920
+Male,25,European,European,Xiaomi,Mi 5,Xiaomi MI 5,phone,phone_video_2,1080,ec622c39861b07aa041e33374a683c15,1920
+Male,25,European,European,,,,,webcam_photo_1,2688,ec622c39861b07aa041e33374a683c15,1512
+Male,25,European,European,,,,,webcam_photo_2,2688,ec622c39861b07aa041e33374a683c15,1512
+Male,25,European,European,,,,,webcam_video_1,1920,ec622c39861b07aa041e33374a683c15,1080
+Male,25,European,European,,,,,webcam_video_2,1920,ec622c39861b07aa041e33374a683c15,1080
+Male,23,Central Asian,Asian,Apple,iPhone SE (2nd generation),Apple iPhone SE (2nd generation),phone,phone_photo_1,2320,bb77e09b36b8ef5a3d090719e137603e,3088
+Male,23,Central Asian,Asian,Apple,iPhone SE (2nd generation),Apple iPhone SE (2nd generation),phone,phone_photo_2,2320,bb77e09b36b8ef5a3d090719e137603e,3088
+Male,23,Central Asian,Asian,Apple,iPhone SE (2nd generation),Apple iPhone SE (2nd generation),phone,phone_video_1,1080,bb77e09b36b8ef5a3d090719e137603e,1920
+Male,23,Central Asian,Asian,Apple,iPhone SE (2nd generation),Apple iPhone SE (2nd generation),phone,phone_video_2,1080,bb77e09b36b8ef5a3d090719e137603e,1920
+Male,23,Central Asian,Asian,,,,,webcam_photo_1,640,bb77e09b36b8ef5a3d090719e137603e,360
+Male,23,Central Asian,Asian,,,,,webcam_photo_2,640,bb77e09b36b8ef5a3d090719e137603e,360
+Male,23,Central Asian,Asian,,,,,webcam_video_1,640,bb77e09b36b8ef5a3d090719e137603e,480
+Male,23,Central Asian,Asian,,,,,webcam_video_2,640,bb77e09b36b8ef5a3d090719e137603e,480
+Male,42,European,European,Samsung,Galaxy M12,Samsung SM-M127F,phone,phone_photo_1,1980,42b3da630ad955058e424ae9044f878b,2640
+Male,42,European,European,Samsung,Galaxy M12,Samsung SM-M127F,phone,phone_photo_2,1980,42b3da630ad955058e424ae9044f878b,2640
+Male,42,European,European,Samsung,Galaxy M12,Samsung SM-M127F,phone,phone_video_1,1080,42b3da630ad955058e424ae9044f878b,1920
+Male,42,European,European,Samsung,Galaxy M12,Samsung SM-M127F,phone,phone_video_2,1080,42b3da630ad955058e424ae9044f878b,1920
+Male,42,European,European,,,,,webcam_photo_1,640,42b3da630ad955058e424ae9044f878b,360
+Male,42,European,European,,,,,webcam_photo_2,640,42b3da630ad955058e424ae9044f878b,360
+Male,42,European,European,,,,,webcam_video_1,640,42b3da630ad955058e424ae9044f878b,360
+Male,42,European,European,,,,,webcam_video_2,640,42b3da630ad955058e424ae9044f878b,360
+Female,20,European,European,Tecno,Mobile Limited CG7N,Tecno MOBILE LIMITED TECNO CG7n,,phone_photo_1,3456,03294ef3b71f5fdfef1c54df0e0780ef,4608
+Female,20,European,European,Tecno,Mobile Limited CG7N,Tecno MOBILE LIMITED TECNO CG7n,,phone_photo_2,3456,03294ef3b71f5fdfef1c54df0e0780ef,4608
+Female,20,European,European,Tecno,Mobile Limited CG7N,Tecno MOBILE LIMITED TECNO CG7n,,phone_video_1,1080,03294ef3b71f5fdfef1c54df0e0780ef,1920
+Female,20,European,European,Tecno,Mobile Limited CG7N,Tecno MOBILE LIMITED TECNO CG7n,,phone_video_2,1080,03294ef3b71f5fdfef1c54df0e0780ef,1920
+Female,20,European,European,,,,,webcam_photo_1,800,03294ef3b71f5fdfef1c54df0e0780ef,600
+Female,20,European,European,,,,,webcam_photo_2,800,03294ef3b71f5fdfef1c54df0e0780ef,600
+Female,20,European,European,,,,,webcam_video_1,1280,03294ef3b71f5fdfef1c54df0e0780ef,720
+Female,20,European,European,,,,,webcam_video_2,1280,03294ef3b71f5fdfef1c54df0e0780ef,720
+Female,26,Central Asian,Asian,Samsung,Galaxy A22,Samsung SM-A225F,phone,phone_photo_1,2556,74683eac54a52e579e213060ab4ebf26,3408
+Female,26,Central Asian,Asian,Samsung,Galaxy A22,Samsung SM-A225F,phone,phone_photo_2,2556,74683eac54a52e579e213060ab4ebf26,3408
+Female,26,Central Asian,Asian,Samsung,Galaxy A22,Samsung SM-A225F,phone,phone_video_1,1080,74683eac54a52e579e213060ab4ebf26,1920
+Female,26,Central Asian,Asian,Samsung,Galaxy A22,Samsung SM-A225F,phone,phone_video_2,1080,74683eac54a52e579e213060ab4ebf26,1920
+Female,26,Central Asian,Asian,,,,,webcam_photo_1,640,74683eac54a52e579e213060ab4ebf26,480
+Female,26,Central Asian,Asian,,,,,webcam_photo_2,640,74683eac54a52e579e213060ab4ebf26,480
+Female,26,Central Asian,Asian,,,,,webcam_video_1,640,74683eac54a52e579e213060ab4ebf26,480
+Female,26,Central Asian,Asian,,,,,webcam_video_2,640,74683eac54a52e579e213060ab4ebf26,480
+Female,32,European,European,Xiaomi,Redmi Note 7,Xiaomi Redmi Note 7,phone,phone_photo_1,3136,164e9c4de0d016cf00e5174d1df36801,4224
+Female,32,European,European,Xiaomi,Redmi Note 7,Xiaomi Redmi Note 7,phone,phone_photo_2,3136,164e9c4de0d016cf00e5174d1df36801,4224
+Female,32,European,European,Xiaomi,Redmi Note 7,Xiaomi Redmi Note 7,phone,phone_video_1,1080,164e9c4de0d016cf00e5174d1df36801,1920
+Female,32,European,European,Xiaomi,Redmi Note 7,Xiaomi Redmi Note 7,phone,phone_video_2,1080,164e9c4de0d016cf00e5174d1df36801,1920
+Female,32,European,European,,,,,webcam_photo_1,1280,164e9c4de0d016cf00e5174d1df36801,720
+Female,32,European,European,,,,,webcam_photo_2,1280,164e9c4de0d016cf00e5174d1df36801,720
+Female,32,European,European,,,,,webcam_video_1,1280,164e9c4de0d016cf00e5174d1df36801,720
+Female,32,European,European,,,,,webcam_video_2,1280,164e9c4de0d016cf00e5174d1df36801,720
+Female,24,European,European,Apple,iPhone 11,Apple iPhone 11,phone,phone_photo_1,2316,bd0aaef681cf08e4ceea9238be13351a,3088
+Female,24,European,European,Apple,iPhone 11,Apple iPhone 11,phone,phone_photo_2,2316,bd0aaef681cf08e4ceea9238be13351a,3088
+Female,24,European,European,Apple,iPhone 11,Apple iPhone 11,phone,phone_video_1,1080,bd0aaef681cf08e4ceea9238be13351a,1920
+Female,24,European,European,Apple,iPhone 11,Apple iPhone 11,phone,phone_video_2,1080,bd0aaef681cf08e4ceea9238be13351a,1920
+Female,24,European,European,,,,,webcam_photo_1,1280,bd0aaef681cf08e4ceea9238be13351a,720
+Female,24,European,European,,,,,webcam_photo_2,1280,bd0aaef681cf08e4ceea9238be13351a,720
+Female,24,European,European,,,,,webcam_video_1,1280,bd0aaef681cf08e4ceea9238be13351a,720
+Female,24,European,European,,,,,webcam_video_2,1280,bd0aaef681cf08e4ceea9238be13351a,720
+Female,26,African,African,Ulefone,Armor 8,Ulefone Armor 8,phone,phone_photo_1,1080,63b7ad4ea16120993f7363934a133d79,1920
+Female,26,African,African,Ulefone,Armor 8,Ulefone Armor 8,phone,phone_photo_2,1080,63b7ad4ea16120993f7363934a133d79,1920
+Female,26,African,African,Ulefone,Armor 8,Ulefone Armor 8,phone,phone_video_1,1080,63b7ad4ea16120993f7363934a133d79,1920
+Female,26,African,African,Ulefone,Armor 8,Ulefone Armor 8,phone,phone_video_2,1080,63b7ad4ea16120993f7363934a133d79,1920
+Female,26,African,African,,Trust Trino,Trust Trino,,webcam_photo_1,1920,63b7ad4ea16120993f7363934a133d79,1080
+Female,26,African,African,,Trust Trino,Trust Trino,,webcam_photo_2,1920,63b7ad4ea16120993f7363934a133d79,1080
+Female,26,African,African,,Trust Trino,Trust Trino,,webcam_video_1,1920,63b7ad4ea16120993f7363934a133d79,1080
+Female,26,African,African,,Trust Trino,Trust Trino,,webcam_video_2,1920,63b7ad4ea16120993f7363934a133d79,1080
+Male,28,African,African,Huawei,Y9A,Huawei Y9a,,phone_photo_1,360,2829c14253f9bf26579c54b04a62b4af,640
+Male,28,African,African,Huawei,Y9A,Huawei Y9a,,phone_photo_2,360,2829c14253f9bf26579c54b04a62b4af,640
+Male,28,African,African,Huawei,Y9A,Huawei Y9a,,phone_video_1,360,2829c14253f9bf26579c54b04a62b4af,640
+Male,28,African,African,Huawei,Y9A,Huawei Y9a,,phone_video_2,360,2829c14253f9bf26579c54b04a62b4af,640
+Male,28,African,African,,Leshp Usb,LESHP USB,webcam,webcam_photo_1,1280,2829c14253f9bf26579c54b04a62b4af,720
+Male,28,African,African,,Leshp Usb,LESHP USB,webcam,webcam_photo_2,1280,2829c14253f9bf26579c54b04a62b4af,720
+Male,28,African,African,,Leshp Usb,LESHP USB,webcam,webcam_video_1,1280,2829c14253f9bf26579c54b04a62b4af,720
+Male,28,African,African,,Leshp Usb,LESHP USB,webcam,webcam_video_2,1280,2829c14253f9bf26579c54b04a62b4af,720
